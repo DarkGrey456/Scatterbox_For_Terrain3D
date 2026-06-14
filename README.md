@@ -1,5 +1,8 @@
 Scatterbox didn't work with Terrain3D with dynamic editor collision enabled. This code does a raycast to determine the height
-of the Terrain3D in the editor and runs the scatterbox that way. I have only added the contents of the Scatterbox Folder in the
+of the Terrain3D in the editor and runs the scatterbox that way. 
+This only works for scene scattering, if you want to scatter .res objects you will have to modify the code. See 
+The ScatterScene3D.gd for the raycast function.
+I have only added the contents of the Scatterbox Folder in the
 the addons directory - users would have to make thier own directory in addons , e.g. res://addons/scatterbox/
 and paste the contents in there.
 
